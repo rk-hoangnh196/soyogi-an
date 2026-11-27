@@ -1,5 +1,9 @@
 # アンニエン（An Nhiên）— Landing page
 
+![アンニエン — showcase](docs/showcase.jpg)
+
+Xem trang: https://rk-hoangnh196.github.io/soyogi-an/
+
 Landing page tiếng Nhật cho một cơ sở chăm sóc người cao tuổi (高齢者医療・シニアケア). Đây là **dự án concept**: tên thương hiệu, nội dung và hình ảnh đều mang tính minh hoạ (コンセプトデザインです。掲載内容・画像はイメージです。).
 
 - Dựng bằng HTML/CSS/JS thuần, không cần build.
