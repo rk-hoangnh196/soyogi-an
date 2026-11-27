@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <!-- アンニエン mark: a sheltering arch over a two-leaf seedling (住まい + 健やかさ) -->
+  <path d="M5.5 23.5C5.5 14.6 12 7.5 20 7.5S34.5 14.6 34.5 23.5" stroke="#123F20" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M10 33.5h20" stroke="#123F20" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M20 33V22" stroke="#123F20" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M20 26.5c-5.3 0-8.6-3.4-8.6-8.4 5.2 0 8.6 3.3 8.6 8.4Z" fill="#6DB283"/>
+  <path d="M20 23.2c0-5.5 3.4-9.1 9-9.1 0 5.6-3.5 9.1-9 9.1Z" fill="#123F20"/>
+</svg>
